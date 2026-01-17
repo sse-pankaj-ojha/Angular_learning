@@ -1,0 +1,70 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Intro to Angular",
+      "description": "Learn Angular basics",
+      "price": 49,
+      "date": "2025-03-01",
+      "img": "Angular2.png",
+      "soldOut": false
+    },
+    {
+      "id": 2,
+      "title": "React Advanced",
+      "description": "Deep dive into React",
+      "price": 99,
+      "date": "2025-04-10",
+      "img": "React.png",
+      "soldOut": true
+    },
+    {
+      "id": 3,
+      "title": "Vue Fundamentals",
+      "description": "Vuew basics and beyond",
+      "price": 45,
+      "onSale": true,
+      "date": "2025-05-05",
+      "img": "vue.png",
+      "soldOut": false
+    },
+    {
+      "id": 1768543021134,
+      "title": "Java",
+      "description": "Lets Learn Java",
+      "price": 50,
+      "date": "2026-01-01",
+      "img": "image.png",
+      "soldOut": false
+    }
+  ],
+  "students": [
+    {
+      "id": 1768451333760,
+      "name": "Pankaj Ojha",
+      "email": "pankaj.professional92@gmail.com",
+      "enrolledCourses": [],
+      "enrolledCourseIds": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "id": 1768451502155,
+      "name": "Pankaj Ojha",
+      "email": "pankaj.professional92@gmail.com",
+      "enrolledCourseIds": [
+        "2"
+      ],
+      "enrolledCourses": []
+    },
+    {
+      "id": 1768609067659,
+      "name": "Pankaj Ojha",
+      "email": "pankajojha63@gmail.com",
+      "enrolledCourseIds": [
+        "1768543021134"
+      ]
+    }
+  ]
+}

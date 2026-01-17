@@ -1,0 +1,11 @@
+<h2> Course Detail </h2>
+
+@if(course) {
+    <div>
+        <h3>{{course.title}}</h3>
+        <p>{{course.description}}</p>
+        <p>{{course.price | currency: 'INR'}}</p>
+        <p>{{course.date | date: 'longDate'}}</p>
+        <img [src] ='course.img' [alt]="course.title" width="100">
+    </div>
+}

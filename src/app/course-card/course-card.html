@@ -1,0 +1,28 @@
+@if(course != null) {
+<div class="course-card">
+    <img [src] ='course.img' [alt]="course.title" width="100">
+        <h3>{{course.title}}</h3>
+        <p>{{course.description}}</p>
+        <p>{{course.price | currency: 'INR'}}</p>
+        <p>{{course.date | date: 'longDate'}}</p>
+        
+       @if (course.price< 50) {
+            <div class="specialOffer">Special Discount Available!</div>
+        }
+        <button 
+            (click) ="viewDetails(course.id)" 
+            [disabled]="course.soldOut">
+           See Details
+        </button>
+        <button 
+            (click) ="whislist()" 
+            [disabled]="course.soldOut">
+            Add to Whislist
+        </button>
+        <button 
+            (click) ="enrollCourse()" 
+            [disabled]="course.soldOut">
+            Click to Enroll
+        </button>
+    </div>
+}

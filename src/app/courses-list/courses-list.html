@@ -1,0 +1,22 @@
+
+<h2>{{courseTitle}}</h2>
+@if (wishlist.length>0) {
+<div class ="wishlist">
+
+<span class = "heart"></span>
+My Whistlist:
+@for(course of wishlist; track course.title){
+    <span class = "wishlist-item">{{course.title}}</span>
+}
+
+</div>
+
+}
+
+@for (course of courses; track course.id) {
+    <app-course-card 
+        [course] ="course" 
+        (enroll) = "onCourseEnrolled($event)"
+        (addToWishlist) ="onCourseWishlisted($event)">
+    </app-course-card>
+}
